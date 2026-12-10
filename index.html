@@ -9,7 +9,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:title" content="Sarmad Javed · Mechanical Engineer">
 <meta property="og:description" content="Simulation-driven design and research: CFD, propulsion and structural analysis.">
-<meta property="og:image" content="https://engrsarmad.github.io/assets/img/rde-tile.jpg">
+<meta property="og:image" content="https://engrsarmad.github.io/rde-tile.jpg">
 <meta property="og:url" content="https://engrsarmad.github.io/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -60,7 +60,7 @@ nav .wrap{display:flex;justify-content:space-between;align-items:center;height:7
 <button class="mb" id="mb" aria-expanded="false" aria-controls="mn">Menu</button><div class="mn" id="mn"><a href="#home" class="x">Home</a><a href="#about">About</a><a href="#research">Research</a><a href="#works">Works</a><a href="#contact">Contact</a></div></div></nav>
 
 <style>
-#home{position:relative;min-height:100svh;display:flex;align-items:center;background:#07090b url(assets/img/hero-bg.jpg) center/cover no-repeat;overflow:hidden}
+#home{position:relative;min-height:100svh;display:flex;align-items:center;background:#07090b url(hero-bg.jpg) center/cover no-repeat;overflow:hidden}
 #home::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,7,10,.88) 0,rgba(5,7,10,.55) 55%,rgba(5,7,10,.35) 100%),linear-gradient(0deg,rgba(5,7,10,.9) 0,transparent 30%)}
 #flow{position:absolute;inset:0;width:100%;height:100%;opacity:.55;mix-blend-mode:screen}
 .hero{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:40px;width:100%}
@@ -122,7 +122,7 @@ table.sk{width:100%;border-collapse:collapse;font-size:14.5px}
 </style>
 <section id="about" class="band"><div class="wrap">
   <div class="intro">
-    <img class="me" src="assets/img/sarmad-headshot.jpg" alt="Portrait of Sarmad Javed">
+    <img class="me" src="sarmad-headshot.jpg" alt="Portrait of Sarmad Javed">
     <div class="lab">About</div>
     <h2>Who am I?</h2>
     <p class="lead">I'm a mechanical engineer from Lahore, Pakistan, working at the meeting point of simulation and real-world hardware. At Air University Islamabad I focused on aerospace propulsion and structural analysis. That work led to my thesis on Rotating Detonation Engines, which won <em>Best Aerospace Project 2025</em> and was published by Springer. Today I'm a Mechanical Engineer at Applus Velosi. I carry out design reviews of static and rotating equipment and develop asset integrity documentation for clients across the oil, gas and fertilizer sectors.</p>
@@ -137,7 +137,7 @@ table.sk{width:100%;border-collapse:collapse;font-size:14.5px}
       <tr><td>Design of experiments</td><td>Mechanism assembly</td><td>Machine learning</td><td>Technical writing</td></tr>
     </table></div></div>
   </div>
-  <a class="btn cv" href="assets/Sarmad_Javed_CV.pdf" target="_blank" rel="noopener">Download my CV</a>
+  <a class="btn cv" href="Sarmad_Javed_CV.pdf" target="_blank" rel="noopener">Download my CV</a>
 
   <div class="exp">
     <h3>My Experience</h3>
@@ -172,7 +172,7 @@ table.sk{width:100%;border-collapse:collapse;font-size:14.5px}
 <section id="research" class="band"><div class="wrap">
   <div class="intro"><div class="lab">Research</div><h2>Published Work.</h2><p>Two peer-reviewed papers, from detonation-based propulsion to structural vibration control.</p></div>
   <article class="pub">
-    <img src="assets/img/pub-rde.svg" alt="Rotating detonation engine pressure field illustration">
+    <img src="pub-rde.svg" alt="Rotating detonation engine pressure field illustration">
     <div><div class="lab">2026 · Springer Nature</div>
       <h3>Conceptual Design of a Continuous Wave (Rotating Detonation) Engine for Suborbital Flight Vehicles</h3>
       <p class="au">Shanza Roshan, Ali Sarosh, <b>Sarmad Javed</b>, et al.</p>
@@ -191,7 +191,7 @@ table.sk{width:100%;border-collapse:collapse;font-size:14.5px}
 }</pre></div>
   </article>
   <article class="pub">
-    <img src="assets/img/pub-ieee.svg" alt="Reinforced concrete frame with viscous dampers illustration">
+    <img src="pub-ieee.svg" alt="Reinforced concrete frame with viscous dampers illustration">
     <div><div class="lab">2024 · IEEE</div>
       <h3>Vibrational Analysis of a Reinforced Concrete Structure using Viscous Dampers</h3>
       <p class="au">Shanza Roshan, <b>Sarmad Javed</b>, Shazaib Ali, et al.</p>
@@ -321,7 +321,7 @@ dialog::backdrop{background:rgba(3,5,8,.88)}
 
 <script>
 {
-const I='assets/img/';
+const I='';
 const ic={
 li:'<svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05C20.6 8.65 21 11.2 21 14.5V21h-4v-5.8c0-1.4 0-3.2-1.95-3.2s-2.25 1.5-2.25 3.1V21H9z"/></svg>',
 ig:'<svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.6a5.2 5.2 0 1 0 0 10.4 5.2 5.2 0 0 0 0-10.4zm0 8.6a3.4 3.4 0 1 1 0-6.8 3.4 3.4 0 0 1 0 6.8zm5.4-9.9a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>',
